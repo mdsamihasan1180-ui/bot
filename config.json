@@ -1,0 +1,10 @@
+{
+  "items_per_page": 8,
+  "recent_limit": 10,
+  "max_favorites": 50,
+  "max_saved_items": 50,
+  "max_upload_bytes": 1048576,
+  "rate_limit": {"requests": 20, "seconds": 10},
+  "backup": {"every_hours": 6, "keep": 28},
+  "ads": {"every_n_opens": 5, "min_interval_seconds": 300, "countdown_seconds": 10}
+}

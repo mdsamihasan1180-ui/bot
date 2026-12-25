@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>LiveProBot</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <main>
+    <span class="label">Sponsored</span>
+    <section id="ad" aria-live="polite">
+      <img id="image" alt="" hidden>
+      <h1 id="title">LiveProBot</h1>
+      <p id="text">…</p>
+      <button id="visit" class="visit" hidden></button>
+    </section>
+    <div class="bar"><div id="fill"></div></div>
+    <p id="timer">10</p>
+    <button id="close" disabled>Close Ad</button>
+    <button id="retry" class="secondary" hidden>Retry</button>
+    <button id="continue" class="secondary" hidden>Continue</button>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

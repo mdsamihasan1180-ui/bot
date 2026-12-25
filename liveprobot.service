@@ -1,0 +1,16 @@
+[Unit]
+Description=LiveProBot Telegram bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=liveprobot
+WorkingDirectory=/opt/LiveProBot
+ExecStart=/opt/LiveProBot/venv/bin/python bot.py
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

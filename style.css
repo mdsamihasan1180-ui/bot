@@ -1,0 +1,17 @@
+:root { --bg: var(--tg-theme-bg-color, #0f172a); --fg: var(--tg-theme-text-color, #f8fafc); --accent: #2563eb; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: system-ui, "Noto Sans Bengali", sans-serif; }
+main { max-width: 420px; margin: 0 auto; padding: 16px; display: flex; flex-direction: column; gap: 12px; min-height: 100vh; }
+.label { align-self: flex-start; background: #f59e0b; color: #111; font-weight: 700; font-size: 12px; padding: 3px 10px; border-radius: 999px; }
+#ad { flex: 1; border: 1px solid rgba(127,127,127,.35); border-radius: 16px; padding: 16px; text-align: center; display: flex; flex-direction: column; justify-content: center; gap: 8px; }
+#ad img { max-width: 100%; border-radius: 12px; }
+h1 { font-size: 20px; margin: 0; }
+p { margin: 0; white-space: pre-line; }
+.bar { height: 8px; background: rgba(127,127,127,.3); border-radius: 8px; overflow: hidden; }
+#fill { height: 100%; width: 0; background: var(--accent); transition: width .2s linear; }
+#timer { text-align: center; font-variant-numeric: tabular-nums; }
+button { border: 0; border-radius: 12px; padding: 14px; font-size: 16px; font-weight: 600; background: #16a34a; color: #fff; cursor: pointer; }
+button:disabled { background: #64748b; cursor: not-allowed; opacity: .7; }
+.visit { background: var(--accent); }
+.secondary { background: #475569; }
